@@ -1,0 +1,85 @@
+name: Bug report
+description: Something in p2coder does not work as expected.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Please keep logs minimal and remove tokens,
+        private prompts, session content, and other sensitive data before posting.
+        For security issues use the private link on the previous screen.
+
+  - type: input
+    id: dsh-version
+    attributes:
+      label: DSH version
+      description: The exact version shown by DSH.
+      placeholder: 0.3.0-rc.3
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: Windows 11, macOS 15, Ubuntu 24.04
+    validations:
+      required: true
+
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Pause mode
+      options:
+        - Not using pause
+        - safe wait
+        - safe stop
+        - force
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the observed behavior, including the status chip text.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a session and start a task...
+        2. Click Pause...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Redacted logs, screenshots, a state file without sensitive data, or anything else useful.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues for this problem.
+          required: true
+        - label: I am not reporting a security vulnerability in this public issue.
+          required: true

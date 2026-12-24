@@ -1,0 +1,42 @@
+name: Feature request
+description: Suggest an improvement to p2coder.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please check the compatibility section in the README first. Features that
+        rely on newer DSH APIs need a compatible DSH version and a migration plan.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What are you trying to do, and what gets in the way?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: What should p2coder do, and how should the user interact with it?
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
+
+  - type: input
+    id: dsh-version
+    attributes:
+      label: DSH version (optional)
+      placeholder: 0.3.0-rc.3
+    validations:
+      required: false

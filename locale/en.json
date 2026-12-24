@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "p2coder",
+    "description": "Adds three persistent task controls beside the DSH Web composer: ⏸ Pause, ▶ Resume, and ⏹ Cancel. Choose safe wait (default; lets the current step finish naturally), safe stop (may interrupt a live model stream, but never a running tool), or force (interrupts immediately, including tools). Pause waits at the next step boundary; Resume continues from the committed session log without replaying completed steps, and after an interrupting pause it records a short resume notice. Slash commands: /pause [safe-wait|safe-stop|force], /resume, /cancel, and /p2coder. Pause requests and states are stored in ~/.dsh/task-control and survive DSH restarts. Cancel also clears queued input. Force and safe stop may leave an interrupted tool call with an unknown outcome, so the resume notice asks the model to verify it before continuing. Verified on DSH 0.3.0-rc.3. Disabling the bundle removes its buttons, commands, and pause gate; existing state files stay on disk."
+  }
+}

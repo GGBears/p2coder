@@ -1,0 +1,19 @@
+# Dependencies and test output
+node_modules/
+coverage/
+*.log
+*.tgz
+
+# Local environment and editor state
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# DSH task-control state is user data, never repository content
+.dsh/
+task-control/
+.tmp/
