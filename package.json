@@ -1,0 +1,56 @@
+{
+  "name": "p2coder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pause, resume, and cancel tasks in DSH Web with durable pause state.",
+  "license": "MIT",
+  "author": "p2coder contributors",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "pause",
+    "resume",
+    "cancel",
+    "task-control"
+  ],
+  "scripts": {
+    "test": "node test/p2coder.test.mjs && node test/package.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "README.ru.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "docs",
+    "locale/*.json",
+    "icon.svg",
+    "test"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.3",
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
