@@ -72,6 +72,7 @@ for (const file of [
   'CODE_OF_CONDUCT.md',
   'SECURITY.md',
   'RELEASING.md',
+  'PUBLISHING.ru.md',
   'LICENSE',
   '.gitignore',
   '.gitattributes',

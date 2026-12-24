@@ -131,4 +131,5 @@ npm test
 - [Как предложить изменение](CONTRIBUTING.md)
 - [Политика безопасности](SECURITY.md)
 - [История изменений](CHANGELOG.md)
+- [Как выложить на GitHub](PUBLISHING.ru.md)
 - [Лицензия MIT](LICENSE)

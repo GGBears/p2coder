@@ -3,6 +3,8 @@
 The plugin is distributed as a repository directory, not as an npm package.
 This checklist covers the first public release.
 
+Пошаговая версия на русском: [PUBLISHING.ru.md](PUBLISHING.ru.md).
+
 ## Before the first push
 
 1. Review `LICENSE` and replace “p2coder contributors” with the preferred
